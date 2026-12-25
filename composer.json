@@ -12,37 +12,37 @@
     "description": "A coroutine framework that focuses on hyperspeed and flexible, specifically use for build microservices and middlewares.",
     "license": "Apache-2.0",
     "require": {
-        "php": ">=8.0",
-        "hyperf/cache": "~2.2.0",
-        "hyperf/command": "~2.2.0",
-        "hyperf/config": "~2.2.0",
-        "hyperf/db-connection": "~2.2.0",
-        "hyperf/framework": "~2.2.0",
-        "hyperf/guzzle": "~2.2.0",
-        "hyperf/http-server": "~2.2.0",
-        "hyperf/logger": "~2.2.0",
-        "hyperf/memory": "~2.2.0",
-        "hyperf/process": "~2.2.0",
-        "hyperf/database": "~2.2.0",
-        "hyperf/redis": "~2.2.0",
-        "hyperf/grpc-client": "~2.2.0",
-        "hyperf/grpc-server": "~2.2.0",
-        "hyperf/constants": "~2.2.0",
-        "hyperf/async-queue": "~2.2.0",
-        "hyperf/amqp": "~2.2.0",
-        "hyperf/model-cache": "~2.2.0",
-        "hyperf/elasticsearch": "~2.2.0",
-        "hyperf/tracer": "~2.2.0"
+        "php": ">=8.3",
+        "hyperf/cache": "~3.2.0",
+        "hyperf/command": "~3.2.0",
+        "hyperf/config": "~3.2.0",
+        "hyperf/db-connection": "~3.2.0",
+        "hyperf/framework": "~3.2.0",
+        "hyperf/guzzle": "~3.2.0",
+        "hyperf/http-server": "~3.2.0",
+        "hyperf/logger": "~3.2.0",
+        "hyperf/memory": "~3.2.0",
+        "hyperf/process": "~3.2.0",
+        "hyperf/database": "~3.2.0",
+        "hyperf/redis": "~3.2.0",
+        "hyperf/grpc-client": "~3.2.0",
+        "hyperf/grpc-server": "~3.2.0",
+        "hyperf/constants": "~3.2.0",
+        "hyperf/async-queue": "~3.2.0",
+        "hyperf/amqp": "~3.2.0",
+        "hyperf/model-cache": "~3.2.0",
+        "hyperf/elasticsearch": "~3.2.0",
+        "hyperf/tracer": "~3.2.0"
     },
     "require-dev": {
         "friendsofphp/php-cs-fixer": "^3.0",
-        "hyperf/devtool": "~2.2.0",
-        "hyperf/ide-helper": "~2.2.0",
-        "hyperf/testing": "~2.2.0",
-        "hyperf/watcher": "^2.2",
+        "hyperf/devtool": "~3.2.0",
+        "hyperf/ide-helper": "~3.2.0",
+        "hyperf/testing": "~3.2.0",
+        "hyperf/watcher": "~3.2.0",
         "mockery/mockery": "^1.0",
-        "phpstan/phpstan": "^0.12",
-        "swoole/ide-helper": "^4.5"
+        "phpstan/phpstan": "^2.1",
+        "swoole/ide-helper": "^5.1 || ^6.0"
     },
     "suggest": {
         "ext-openssl": "Required to use HTTPS.",
@@ -62,11 +62,14 @@
             "HyperfTest\\": "./test/"
         }
     },
-    "minimum-stability": "dev",
+    "minimum-stability": "stable",
     "prefer-stable": true,
     "config": {
         "optimize-autoloader": true,
-        "sort-packages": true
+        "sort-packages": true,
+        "platform": {
+            "php": "8.3.0"
+        }
     },
     "extra": [],
     "scripts": {

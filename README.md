@@ -10,8 +10,8 @@ The various versions of Dockerfile have been prepared for you in the [hyperf/hyp
 
 When you don't want to use Docker as the basis for your running environment, you need to make sure that your operating environment meets the following requirements:  
 
- - PHP >= 7.3
- - Swoole PHP extension >= 4.5，and Disabled `Short Name`
+ - PHP >= 8.3
+ - Swoole PHP extension >= 5.0，and Disabled `Short Name`
  - OpenSSL PHP extension
  - JSON PHP extension
  - PDO PHP extension （If you need to use MySQL Client）
