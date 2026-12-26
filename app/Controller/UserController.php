@@ -4,7 +4,7 @@ namespace App\Controller;
 
 use App\Model\User;
 use Hyperf\HttpServer\Contract\RequestInterface;
-use Hyperf\Utils\Parallel;
+use Hyperf\Coroutine\Parallel;
 
 class UserController extends AbstractController
 {

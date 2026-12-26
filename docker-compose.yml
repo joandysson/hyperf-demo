@@ -3,7 +3,7 @@ version: '3.9'
 services:
   app:
     container_name: app
-    image: hyperf/hyperf:8.0-alpine-v3.13-swoole
+    image: hyperf/hyperf:8.3-alpine-v3.19-swoole
     working_dir: /app
     entrypoint: ["php", "bin/hyperf.php", "server:watch"]
     volumes:

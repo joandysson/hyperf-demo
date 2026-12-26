@@ -13,12 +13,11 @@ namespace App\Constants;
 
 use Hyperf\Constants\AbstractConstants;
 use Hyperf\Constants\Annotation\Constants;
+use Hyperf\Constants\Annotation\Message;
 
 #[Constants]
 class ErrorCode extends AbstractConstants
 {
-    /**
-     * @Message("Server Error！")
-     */
+    #[Message("Server Error！")]
     public const SERVER_ERROR = 500;
 }

@@ -14,6 +14,8 @@ namespace HyperfTest;
 use Hyperf\Testing\Client;
 use PHPUnit\Framework\TestCase;
 
+use function Hyperf\Support\make;
+
 /**
  * Class HttpTestCase.
  * @method get($uri, $data = [], $headers = [])
@@ -29,9 +31,9 @@ abstract class HttpTestCase extends TestCase
      */
     protected $client;
 
-    public function __construct($name = null, array $data = [], $dataName = '')
+    protected function setUp(): void
     {
-        parent::__construct($name, $data, $dataName);
+        parent::setUp();
         $this->client = make(Client::class);
     }
 

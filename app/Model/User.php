@@ -16,17 +16,17 @@ class User extends Model
     /**
      * @var string
      */
-    public $keyType = 'string';
+    protected string $keyType = 'string';
 
     /**
      * @var bool
      */
-    public $incrementing = false;
+    public bool $incrementing = false;
 
     /**
      * The attributes that are mass assignable.
      *
      * @var array
      */
-    protected $fillable = ['id', 'name', 'email', 'created_at', 'updated_at'];
+    protected array $fillable = ['id', 'name', 'email', 'created_at', 'updated_at'];
 }
